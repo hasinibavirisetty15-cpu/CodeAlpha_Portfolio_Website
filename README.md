@@ -7,8 +7,8 @@ A responsive personal portfolio with a warm editorial visual style, subtle motio
 - Responsive desktop, tablet, and mobile layouts with an accessible mobile navigation
 - About, skills, projects, education, and contact sections
 - Scroll reveal motion with reduced-motion support
-- Working email and GitHub links
-- No invented education or work history; profile details reflect the connected GitHub account
+- Personal portrait and working GitHub, LinkedIn, and email links
+- Skills and project descriptions are based on published repositories; no unprovided qualifications are claimed
 
 ## Technologies
 
@@ -24,5 +24,5 @@ Edit `index.html` to update your introduction, email, projects, and profile deta
 
 ## Screenshot
 
-No screenshot is included in this repository yet.
+![Portfolio desktop preview](screenshot.jpg)
 
